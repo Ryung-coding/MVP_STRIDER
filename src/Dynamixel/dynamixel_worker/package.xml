@@ -1,0 +1,16 @@
+<package format="3">
+  <name>dynamixel_worker</name>
+  <version>0.0.0</version>
+  <description>dynamixel read and write node</description>
+  <maintainer email="ryung9514@naver.com">Ryung</maintainer>
+  <license>None</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>dynamixel_interfaces</exec_depend>
+  <depend>dynamixel_sdk</depend>
+  <exec_depend>rclcpp</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

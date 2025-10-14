@@ -1,0 +1,8 @@
+float64[5] a1_mea # arm_1 Read  [rad]
+float64[5] a2_mea # arm_2 Read  [rad]
+float64[5] a3_mea # arm_3 Read  [rad]
+float64[5] a4_mea # arm_4 Read  [rad]
+float64[5] a1_des # arm_1 Write [rad]
+float64[5] a2_des # arm_2 Write [rad]
+float64[5] a3_des # arm_3 Write [rad]
+float64[5] a4_des # arm_4 Write [rad]

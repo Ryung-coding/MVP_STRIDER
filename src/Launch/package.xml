@@ -1,0 +1,16 @@
+<package format="3">
+  <name>capstone_mvp</name>
+  <version>0.0.0</version>
+  <description>Launch package for managing all nodes</description>
+
+  <maintainer email="ryung9514@naver.com">Ryung</maintainer>
+  <license>None</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
